@@ -33,11 +33,11 @@
 <Row><Cell><Data ss:Type="String"></Data></Cell></Row>
 <Row>
 <Cell ss:StyleID="infoLabel"><Data ss:Type="String">Last Updated:</Data></Cell>
-<Cell ss:StyleID="infoValue"><Data ss:Type="String">Monday, December 21, 2026 at 09:54 PM</Data></Cell>
+<Cell ss:StyleID="infoValue"><Data ss:Type="String">Tuesday, December 22, 2026 at 08:06 PM</Data></Cell>
 </Row>
 <Row>
 <Cell ss:StyleID="infoLabel"><Data ss:Type="String">Coverage:</Data></Cell>
-<Cell ss:StyleID="infoValue"><Data ss:Type="String">December 21, 2024 to December 21, 2026</Data></Cell>
+<Cell ss:StyleID="infoValue"><Data ss:Type="String">December 22, 2024 to December 22, 2026</Data></Cell>
 </Row>
 <Row>
 <Cell ss:StyleID="infoLabel"><Data ss:Type="String">Total Approvals:</Data></Cell>
@@ -112,7 +112,7 @@
 <Column ss:Width="250"/>
 <Column ss:Width="400"/>
 <Row ss:Height="35">
-<Cell ss:StyleID="title" ss:MergeAcross="11"><Data ss:Type="String">FDA Master Report - All Approvals (December 21, 2024 to December 21, 2026)</Data></Cell>
+<Cell ss:StyleID="title" ss:MergeAcross="11"><Data ss:Type="String">FDA Master Report - All Approvals (December 22, 2024 to December 22, 2026)</Data></Cell>
 </Row>
 <Row ss:Height="30">
 <Cell ss:StyleID="header"><Data ss:Type="String">#</Data></Cell>
